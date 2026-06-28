@@ -2,8 +2,10 @@ import { useState, useEffect, useCallback, useRef } from "react";
 
 // ─────────────────────────────────────────────
 // 🔑 PASTE YOUR GEMINI API KEY HERE
-const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
-// ─────────────────────────────────────────────
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY?.trim();
+
+console.log(JSON.stringify(GEMINI_API_KEY));
+console.log("Length:", GEMINI_API_KEY?.length);
 
 const COLORS = {
   bg: "#080810",
