@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback, useRef } from "react";
 
 // ─────────────────────────────────────────────
 // 🔑 PASTE YOUR GEMINI API KEY HERE
-const GEMINI_API_KEY = "AQ.Ab8RN6L3v2imS5VNlTuUAZAHnm7VdolVACIWTS48x4b_rOIUtw";
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
 // ─────────────────────────────────────────────
 
 const COLORS = {
